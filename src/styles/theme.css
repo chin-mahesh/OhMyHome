@@ -1,0 +1,48 @@
+/* ---------------------------------------------------
+   THEME VARIABLES — PLACE AT THE VERY TOP OF YOUR CSS FILE!
+---------------------------------------------------*/
+:root {
+  --brand-primary: #6D28D9;
+  --brand-secondary: #F59E0B;
+  --brand-bg: #111827;
+  --brand-text: #ffffff;         /* White text for dark theme */
+  --brand-hover: #2d3748;
+}
+
+/* ---------------------------------------------------
+   TAILWIND UTILITY CLASSES — Place after :root!
+---------------------------------------------------*/
+.bg-brand-bg {
+  background-color: var(--brand-bg);
+}
+
+.text-brand-text {
+  color: var(--brand-text);     /* Uses --brand-text variable, auto-updates with theme! */
+}
+
+.text-brand-primary {
+  color: var(--brand-primary);
+}
+
+.bg-brand-primary {
+  background-color: var(--brand-primary);
+}
+
+.hover\:text-brand-primary:hover {
+  color: var(--brand-primary);
+}
+
+.hover\:bg-brand-hover:hover {
+  background-color: var(--brand-hover);
+}
+
+/* ---------------------------------------------------
+   LIGHT THEME OVERRIDE — Place after all root + utility classes!
+---------------------------------------------------*/
+[data-theme="light"] {
+  --brand-primary: #2563EB;
+  --brand-secondary: #D97706;
+  --brand-bg: #ffffff;
+  --brand-text: #111827;        /* Black/dark text for light theme */
+  --brand-hover: #e5e7eb;
+}
